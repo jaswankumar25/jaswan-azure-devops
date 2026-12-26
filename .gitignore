@@ -1,0 +1,20 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+*.tfvars
+!example.tfvars
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Docker
+.docker/
+
+# IDE
+.vscode/
