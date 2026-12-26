@@ -18,3 +18,4 @@ venv/
 
 # IDE
 .vscode/
+.pytest_cache/
